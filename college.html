@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142d4e">
+  <meta name="description" content="Get guidance on college admissions, courses, fees, examinations, library services and campus facilities.">
+  <title>College Help Desk | Student Support</title>
+  <link rel="stylesheet" href="college.css">
+  <script src="college.js" defer></script>
+</head>
+<body>
+  <main class="app" aria-label="College FAQ chatbot">
+    <section class="chat-panel" aria-label="Chat">
+      <header class="chat-header">
+        <div class="header-brand">
+          <div class="brand-mark" aria-hidden="true">SP</div>
+          <div>
+            <h1 class="header-title">SP College Help Desk</h1>
+            <p class="header-subtitle">Admissions, academics and campus services</p>
+          </div>
+        </div>
+        <div class="status"><span class="status-dot" aria-hidden="true"></span>Ready to help</div>
+      </header>
+
+      <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions">
+        <p class="day-label">I am here to assist you!</p>
+        <div class="message-row assistant">
+          <div class="avatar" aria-hidden="true">✦</div>
+          <div class="message-content">
+            <div class="bubble">Hi! I'm SP College Assistant. Ask me about admissions, courses, fees, the library, examinations or campus services.</div>
+            <p class="message-time">SP College Assistant</p>
+          </div>
+        </div>
+        <div class="suggestions" id="suggestions" aria-label="Suggested questions">
+          <button class="suggestion" type="button" data-question="How do I apply for admission?">How do I apply?</button>
+          <button class="suggestion" type="button" data-question="What courses do you offer?">Tell me about courses</button>
+          <button class="suggestion" type="button" data-question="What are the library timings?">Library timings</button>
+          <button class="suggestion" type="button" data-question="What facilities are available on campus?">Campus facilities</button>
+          <button class="suggestion" type="button" data-question="College contact number">Contact number</button>
+        </div>
+      </div>
+
+      <div class="composer-wrap">
+        <form class="composer" id="chat-form">
+          <input id="chat-input" type="text" name="question" autocomplete="off" placeholder="Type your question here…" aria-label="Type your question" maxlength="300" required>
+          <button class="send" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <p class="disclaimer">For the latest dates, fees and policies, please contact SP College.</p>
+        <p class="creator-credit">Chatbot created by Pankaj Kumar</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
